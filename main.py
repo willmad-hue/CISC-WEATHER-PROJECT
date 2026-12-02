@@ -30,7 +30,66 @@ set_website_framed(False)
 # --------------------------------------------------
 # NEWARK, DELAWARE SETTINGS
 # --------------------------------------------------
-
+add_website_css("""
+body {
+    background-color: #e6f3ff;
+    font-family: Arial, sans-serif;
+    color: #003366;
+    margin: 20px;
+}
+h1 {
+    color: #004080;
+    background-color: #cce6ff;
+    padding: 12px;
+    border: 2px solid #66b3ff;
+    border-radius: 8px;
+}
+h2 {
+    color: #0059b3;
+    border-bottom: 2px solid #99ccff;
+    padding-bottom: 4px;
+}
+button {
+    background-color: #3399ff;
+    color: white;
+    border: 2px solid #0066cc;
+    border-radius: 6px;
+    padding: 8px 14px;
+    margin: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #0073e6;
+}
+input {
+    background-color: #f2f9ff;
+    border: 2px solid #80bfff;
+    border-radius: 4px;
+    padding: 6px;
+    color: #003366;
+}
+table {
+    background-color: white;
+    border-collapse: collapse;
+    width: 100%;
+    border: 2px solid #66b3ff;
+}
+th {
+    background-color: #99ccff;
+    color: #00264d;
+    padding: 8px;
+    border: 1px solid #66b3ff;
+}
+td {
+    padding: 6px;
+    border: 1px solid #cce6ff;
+    text-align: center;
+}
+tr:nth-child(even) {
+    background-color: #f0f8ff;
+}
+""")
 CITY = "Newark"
 STATE_NAME = "Delaware"
 
